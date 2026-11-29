@@ -1,0 +1,131 @@
+/* Lullock: soft dusk palette, low contrast, readable as the scene darkens. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #0d1226;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #e8e4d8;
+}
+
+#scene {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+#scene:active { cursor: grabbing; }
+
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  text-shadow: 0 1px 8px rgba(5, 7, 20, 0.9);
+}
+
+#hud header {
+  position: absolute;
+  top: 28px;
+  left: 36px;
+}
+
+#hud h1 {
+  margin: 0;
+  font-size: 44px;
+  font-weight: normal;
+  letter-spacing: 0.14em;
+  color: #f6e3b4;
+}
+
+#subtitle {
+  margin: 2px 0 0 4px;
+  font-size: 17px;
+  font-style: italic;
+  color: #c9c4e8;
+}
+
+#meters {
+  position: absolute;
+  top: 32px;
+  right: 36px;
+  text-align: right;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #d8d2ea;
+}
+
+#night-dots { letter-spacing: 0.2em; }
+
+#phase-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 74px;
+  text-align: center;
+  font-size: 21px;
+  font-style: italic;
+  color: #efe9d6;
+  margin: 0;
+}
+
+#hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 34px;
+  text-align: center;
+  font-size: 15px;
+  color: #a9a3c4;
+  margin: 0;
+}
+
+#breath-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 96px;
+  text-align: center;
+  font-size: 34px;
+  font-style: italic;
+  color: #f6e3b4;
+  margin: 0;
+}
+
+#goodnight[hidden] { display: none; }
+
+#goodnight {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.goodnight-big {
+  margin: 0;
+  font-size: 64px;
+  font-style: italic;
+  color: #f6e3b4;
+  text-shadow: 0 2px 18px rgba(5, 7, 20, 0.9);
+}
+
+.goodnight-small {
+  margin: 14px 0 0;
+  font-size: 17px;
+  color: #b9b2d2;
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
